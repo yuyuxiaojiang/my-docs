@@ -14,3 +14,5 @@
 - [关于本项目](about.md)
 - [使用指南](guide.md)
 - [API参考](api.md)
+
+本页面用于验证GitHub Actions自动部署。
